@@ -1,5 +1,5 @@
 ### Overview
-Lenneflow consist of multiple spring boot projects
+The Lenneflow ecosystem consist of multiple spring boot projects
 -	Lenneflow
 -	Lenneflow-k8s-api
 -	Lenneflow-qms-api
@@ -17,7 +17,7 @@ The "function-service" microservice is designed to define, deploy, and manage co
 
 #### Worker Service
 The "worker-service" microservice manages Kubernetes clusters within various cloud platforms and supports local clusters as well. It enables the creation, updating, and management of these clusters. It allows also the integration with existing cloud clusters. Additionally, the worker-service manages the vertical scalability of worker nodes, optimizing resource allocation and performance.
-By providing other microservices with access to the clusters, the worker-service facilitates function deployments and API communication with Kubernetes, streamlining operations and enhancing the overall efficiency of the lenneflow application ecosystem.
+By providing other microservices with access to the clusters, the worker-service facilitates function deployments and API communication with Kubernetes, streamlining operations and enhancing the overall efficiency of the Lenneflow application ecosystem.
 
 #### Workflow Service
 #### Orchestration Service
