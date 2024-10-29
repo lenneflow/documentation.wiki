@@ -20,7 +20,11 @@ The "worker-service" microservice manages Kubernetes clusters within various clo
 By providing other microservices with access to the clusters, the worker-service facilitates function deployments and API communication with Kubernetes, streamlining operations and enhancing the overall efficiency of the Lenneflow application ecosystem.
 
 #### Workflow Service
+The "workflow-service" microservice is focused on defining and managing workflows within the application. It provides an API interface for creating, updating, and monitoring workflows, ensuring that all steps are clearly outlined. the workflow-service plays a crucial role in specifying the sequence of functions and their dependencies. 
+
 #### Orchestration Service
+The "orchestration-service" microservice is responsible for the execution and coordination of workflows defined by the workflow-service. It manages the sequencing and timing of tasks across various microservices, ensuring that each step is executed in the correct order and that dependencies are respected. This service handles different triggers, error handling, and retries, allowing for dynamic responses to real-time conditions.
+
 
 
 
