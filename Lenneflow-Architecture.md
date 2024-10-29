@@ -13,6 +13,8 @@ This is the main project. It is developed in a microservice architecture and con
 The "account-service" microservice manages user accounts within the lenneflow application. It handles functionalities such as user registration, authentication, profile management, and password recovery. It interacts with all other microservices and ensures data integrity and privacy.
 
 #### Function Service
+The "function-service" microservice is designed to define, deploy, and manage containerized functions within a Kubernetes cluster. These functions can be invoked via REST APIs, enabling efficient workflows and seamless integration of functionalities. The service also handles horizontal scaling, automatically adjusting the number of function instances based on demand to optimize resource utilization and performance. 
+
 #### Worker Service
 #### Workflow Service
 #### Orchestration Service
