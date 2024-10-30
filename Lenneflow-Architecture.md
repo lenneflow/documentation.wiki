@@ -26,8 +26,13 @@ The "workflow-service" microservice is focused on defining and managing workflow
 #### Orchestration Service
 The "orchestration-service" microservice is responsible for the execution and coordination of workflows defined by the workflow-service. It manages the sequencing and timing of tasks across various microservices, ensuring that each step is executed in the correct order and that dependencies are respected. This service handles different triggers, error handling, and retries, allowing for dynamic responses to real-time conditions.
 
+
 ## Lenneflow-k8s-api
 Lenneflow-k8s-api is a lenneflow dedicated Kubernetes API designed to master the management and orchestration of Kubernetes clusters on diverse cloud platforms. By utilizing Terraform as its core infrastructure-as-code solution, Lenneflow-k8s-api automates and standardizes the deployment, scaling, and lifecycle management of clusters, reducing operational complexity. This integration with Terraform enables seamless provisioning, configuration, and resource management across multi-cloud environments.
+
+
+Lenneflow-qms-api
+Lenneflow-qms-api is a Kubernetes API specifically designed to handle incoming callbacks from various worker services. It efficiently manages and forwards these payloads to a RabbitMQ queue, facilitating structured message processing. This API serves as a bridge between distributed workers operations and centralized workflow message handling, ensuring reliable and ordered processing.
 
 
 
