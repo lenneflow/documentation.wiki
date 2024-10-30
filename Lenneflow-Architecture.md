@@ -5,7 +5,7 @@ The Lenneflow ecosystem consist of multiple spring boot projects
 -	Lenneflow-qms-api
 -	Lenneflow-client
 
-<img src="https://github.com/user-attachments/assets/139788d4-6e06-4134-bf18-5b1d2dbec9ce" width="700">
+<img src="https://github.com/user-attachments/assets/e8ec48c6-65e0-4331-b1ba-e4c96a96e241" width="700">
 
 ### Lenneflow
 
