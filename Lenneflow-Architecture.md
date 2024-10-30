@@ -34,6 +34,8 @@ Lenneflow-k8s-api is a lenneflow dedicated Kubernetes API designed to master the
 ## Lenneflow-qms-api
 Lenneflow-qms-api is a Kubernetes API specifically designed to handle incoming callbacks from various worker services. It efficiently manages and forwards these payloads to a RabbitMQ queue, facilitating structured message processing. This API serves as a bridge between distributed workers operations and centralized workflow message handling, ensuring reliable and ordered processing.
 
+## Lenneflow-client
+Lenneflow-client is a robust client interface for the Lenneflow application, built with Spring Boot and Bootstrap to deliver a responsive and user-friendly experience. Designed for interaction with the Lenneflow backend vis REST API, it enables users to configure, monitor, and manage workflows efficiently, ensuring good task orchestration. 
 
 
 
