@@ -1,4 +1,4 @@
-### Overview
+## Overview
 The Lenneflow ecosystem consist of multiple spring boot projects
 -	Lenneflow
 -	Lenneflow-k8s-api
@@ -7,7 +7,7 @@ The Lenneflow ecosystem consist of multiple spring boot projects
 
 <img src="https://github.com/user-attachments/assets/e8ec48c6-65e0-4331-b1ba-e4c96a96e241" width="700">
 
-### Lenneflow
+## Lenneflow
 
 This is the main project. It is developed in a microservice architecture and consist of following microservices.
 #### Account Service
@@ -25,6 +25,9 @@ The "workflow-service" microservice is focused on defining and managing workflow
 
 #### Orchestration Service
 The "orchestration-service" microservice is responsible for the execution and coordination of workflows defined by the workflow-service. It manages the sequencing and timing of tasks across various microservices, ensuring that each step is executed in the correct order and that dependencies are respected. This service handles different triggers, error handling, and retries, allowing for dynamic responses to real-time conditions.
+
+## Lenneflow-k8s-api
+Lenneflow-k8s-api is a lenneflow dedicated Kubernetes API designed to master the management and orchestration of Kubernetes clusters on diverse cloud platforms. By utilizing Terraform as its core infrastructure-as-code solution, Lenneflow-k8s-api automates and standardizes the deployment, scaling, and lifecycle management of clusters, reducing operational complexity. This integration with Terraform enables seamless provisioning, configuration, and resource management across multi-cloud environments.
 
 
 
