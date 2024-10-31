@@ -20,6 +20,8 @@ https://github.com/lenneflow/documentation/wiki/Setup-RabbitMQ-and-MongoDB <br>
 You can either deploy these applications in a virtual machine or import the source code to run locally using IntelliJ. Ensure to manage application ports to avoid conflicts.
 #### Set Up a Local Kubernetes Cluster 
 For development purposes, you can install a local Kubernetes cluster using MicroK8s. Detailed instructions can be found here.<br>
+https://github.com/lenneflow/documentation/wiki/Setup-MicroK8s-Cluster <br><br>
+
 If you have an AWS account and prefer to run functions on it, you may skip the local Kubernetes setup. After launching the application, provide your AWS credentials, as AWS is the only supported cloud provider at this time. Support for Azure and Google Cloud will be available soon.
 
 ## Configuration
