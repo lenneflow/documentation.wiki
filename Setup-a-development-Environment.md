@@ -13,11 +13,19 @@ Once the project is imported, ensure that all modules are correctly linked. For 
 
 ## Prepare Prerequisites
 Before starting the project, you must complete the following prerequisites:
-#### Database and RabbitMQ Setup 
-Follow the instructions provided at the following link to set up your database and RabbitMQ servers.<br>
-https://github.com/lenneflow/documentation/wiki/Setup-RabbitMQ-and-MongoDB <br>
+
+#### MongoDB and RabbitMQ Setup 
+Follow the instructions provided at following links to set up your database and RabbitMQ servers.<br>
+
+* MongoDB <br>
+https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-ubuntu/#std-label-install-mdb-community-ubuntu<br>
+* RabbitMQ <br>
+https://www.rabbitmq.com/docs/install-debian <br>
+
+
 #### Deploy Lenneflow-k8s-api and Lenneflow-qms-api 
 You can either deploy these applications in a virtual machine or import the source code to run locally using IntelliJ. Ensure to manage application ports to avoid conflicts.
+
 #### Set Up a Local Kubernetes Cluster 
 For development purposes, you can install a local Kubernetes cluster using MicroK8s. Detailed instructions can be found here.<br>
 https://github.com/lenneflow/documentation/wiki/Setup-MicroK8s-Cluster <br><br>
