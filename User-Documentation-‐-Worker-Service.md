@@ -3,8 +3,8 @@ To execute a workflow, a worker is required. Lenneflow provides two primary opti
 * Create a Cluster
 * Register an Existing Cluster
 
-Before creating a cluster, we need to provide the credentials to connect to the cloud platform.
 ### Register cloud credentials
+Before creating or registering a cluster, we need to provide the credentials to connect to the cloud platform.
 Lenneflow needs cloud credentials in order to connect and create the cluster. Those credentials are also provided via REST call.
 #### Sample API Call
 ```curl
@@ -23,6 +23,31 @@ curl \
     "secretKey" : "SECRETKEY"
 }      
 ```
+
+### Register Access Token
+In case we are working with local running cluster, The prerequisites is to get a kubernetes token for the connection. See the local cluster documentation to know how to do that.<br>
+https://github.com/lenneflow/documentation/wiki/Setup-MicroK8s-Cluster
+and then register it
+To register the token. you also nee the kubernetes API Server Endpoint
+#### Sample API Call
+```curl
+curl \
+  --header "Content-Type: application/json" \
+  --request POST\
+  --data @payload.json \
+  http://localhost:47004/api/workers/cluster/api-token
+```
+#### Sample Payload for AWS
+
+```json
+{
+    "description" : "Token of my local k8s",
+    "token" : "THETOKEN",
+    "expiration" : "dd.MM.yyyy"
+}      
+```
+
+
 
 ### Create a Cluster
 Lenneflow enables the creation and management of Kubernetes clusters in the cloud. When creating a cluster, you can specify the minimum and maximum number of nodes for autoscaling, allowing the cluster to adjust resources dynamically based on load, as managed by the cloud provider’s autoscaler. Clusters created through Lenneflow are marked as managed clusters.
@@ -59,8 +84,6 @@ These are the supported types of functions. All defined functions are associated
 
 ### Register an Existing Cluster
 If you already have fully functional clusters, Lenneflow allows you to register and integrate these clusters for use. This option is ideal for local clusters or other pre-existing clusters you wish to bring into Lenneflow. Registered clusters are marked as unmanaged clusters.
-If case you register a LOCAL running cluster, you have to provide the API server endpoint and a connection token. See the local cluster documentation to know how to do that.<br>
-https://github.com/lenneflow/documentation/wiki/Setup-MicroK8s-Cluster
 #### Sample API Call
 ```curl
 curl \
