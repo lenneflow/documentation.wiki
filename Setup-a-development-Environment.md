@@ -1,5 +1,5 @@
 # Instructions
-The Lenneflow application comprises multiple projects, with the primary project hosted in the GitHub repository linked below.<br> 
+The Lenneflow application consist of multiple projects, with the main project Lenneflow that can be found in the repository linked below.<br> 
 https://github.com/lenneflow/lenneflow.git<br>
 Follow these steps to set up your environment:
 
