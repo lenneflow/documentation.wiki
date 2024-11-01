@@ -25,10 +25,9 @@ curl \
 ```
 
 ### Register Access Token
-In case we are working with local running cluster, The prerequisites is to get a kubernetes token for the connection. See the local cluster documentation to know how to do that.<br>
-https://github.com/lenneflow/documentation/wiki/Setup-MicroK8s-Cluster
-and then register it
-To register the token. you also nee the kubernetes API Server Endpoint
+If working with a locally running cluster, obtaining a Kubernetes token is required for the connection. Refer to the local cluster documentation for instructions.<br>
+https://github.com/lenneflow/documentation/wiki/Setup-MicroK8s-Cluster <br>
+and then register the token.
 #### Sample API Call
 ```curl
 curl \
