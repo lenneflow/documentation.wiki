@@ -170,3 +170,22 @@ curl \
 ```
 Explanations
 * **subWorkflowUid**: The ID of the subworkflow to call.
+
+# Access Workflow and Steps Data
+As previously discussed, you can access both defined input and output data during a workflow run. The syntax for accessing this data is as follows:
+
+#### Accessing Data:
+For Workflow Step Data: <br>
+**[myStep.input.minValue]**
+
+* My Step: The name of the workflow step.
+* Input: Specifies the type of data to select, which can be input data for the step or output data from it.
+* MinValue: The starting point in the data path, with further segments separated by dots (e.g., data.subdata.subsubdata).<br>
+
+To Access Global Input Data:<br>
+**[workflow.input.path.to.the.data]**<br>
+The term workflow.input is static and should not be changed.
+
+#### Creating Expressions:
+For switch cases or loops, it’s necessary to create expressions for evaluation. Lenneflow can evaluate basic expressions such as + , - , >, <= and more. <br>
+These can be combined with accessed data, for example, **"[myStep.input.minValue] > 0"**."
