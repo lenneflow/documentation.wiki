@@ -113,3 +113,60 @@ curl \
 Explanations
 * **switchCase**: Specifies the case to evaluate, which can be a value or an expression as shown in the example. The result should match one of the decision case names.
 * **Decision Cases**: A list of possible cases. The case that matches the result of the switchCase field will be executed. If there’s no match, the default case is executed. Note that every switch step requires a default case.
+
+## Create a do while Step
+#### Sample API Call
+```curl
+curl \
+  --header "Content-Type: application/json" \
+  --request POST\
+  --data @payload.json \
+  http://lenneflowserver/api/workflows/steps/while
+```
+#### Sample Payload
+
+```json
+{
+    "name" : "W1Step4",
+    "workflowUid" : "ef2484eb-2fa0-4216-8c7b-e9bb9baca80f",
+    "description": "Step 4 of workflow 1",
+    "executionOrder" : 4,
+    "retryCount" : 0,
+    "stopCondition" : "[W1Step4.output.randomValue] > 10"
+    "functionId" : "4650fed2-81da-4ee2-b4b6-43251440324b",
+     "inputData" : {
+            "minValue": "[W2Step2.output.randomValue]",
+            "maxValue": 100
+        } 
+}
+```
+Explanations
+* **stopCondition**: The stop condition of the loop.
+
+## Create a sub workflow Step
+#### Sample API Call
+```curl
+curl \
+  --header "Content-Type: application/json" \
+  --request POST\
+  --data @payload.json \
+  http://lenneflowserver/api/workflows/steps/sub-workflow
+```
+#### Sample Payload
+
+```json
+{
+    "name" : "W1Step4",
+    "workflowUid" : "ef2484eb-2fa0-4216-8c7b-e9bb9baca80f",
+    "subWorkflowUid" : "b4b6s4f8-4ee2-4216-8c7b-e9bb9bac984g",
+    "description": "Step 4 of workflow 1",
+    "executionOrder" : 4,
+    "functionId" : "4650fed2-81da-4ee2-b4b6-43251440324b",
+     "inputData" : {
+            "minValue": "[W2Step2.output.randomValue]",
+            "maxValue": 100
+        } 
+}
+```
+Explanations
+* **subWorkflowUid**: The ID of the subworkflow to call.
