@@ -66,7 +66,7 @@ To add additional nodes to the cluster, use the command:
 microk8s add-node
 ```
 
-## Generate an API access Token
+## Get API Server Endpoint and Generate an API access Token
 In order to connect and deploy Functions to the Kubernetes Cluster, Lenneflow need the API Server endpoint and an access token. 
 
 #### Find the API Server Endpoint
@@ -78,7 +78,7 @@ kubectl config view
 
 Don't forget the replace the local IP (127.0.0.1) by the hostname while entering the "apiServerEndpoint" value to the cluster payload.
 
-#### Get API Server Endpoint and Generate Access Token
+#### Generate Access Token
 To generate the access token please follow these steps.<br><br>
 
 First create a service account.
