@@ -23,7 +23,7 @@ The callBackUrl specifies the URL to which the result payload should be sent. Th
 }
 ```
 **runStatus** and **outputData** are mandatory fields. <br><br>
-##### Possible runStatus:
+##### Possible runStatus
 * CANCELED
 * FAILED
 * PAUSED
