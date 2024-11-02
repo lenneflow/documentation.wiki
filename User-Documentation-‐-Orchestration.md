@@ -11,7 +11,6 @@ curl \
   http://lenneflowserver/api/control/workflows/input-data
 ```
 #### Sample Payload
-
 ```json
 {
   "name": "globalInput",
@@ -25,3 +24,56 @@ curl \
 When defining a workflow, we specified an **inputDataSchema**. To use global input data with this workflow, the payload must conform to the defined input data schema.
 
 # Start a Workflow Run
+There are three ways to initiate a workflow run:
+* Without Global Input
+* With Global Input as Payload
+* With the ID of a Predefined Global Input"
+
+### Start without Global Input
+#### Sample API Call
+```curl
+curl \
+  --header "Content-Type: application/json" \
+  --request GET\
+  http://lenneflowserver/api/control/workflows/{workflow-id}/start
+```
+
+### Start with Global Input as Payload
+#### Sample API Call
+```curl
+curl \
+  --header "Content-Type: application/json" \
+  --request POST\
+  --data @payload.json \
+  http://lenneflowserver/api/control/workflows/{workflow-id}/start
+```
+#### Sample Payload
+```json
+{
+  "name": "workflowInput",
+  "description": "random function",
+  "inputData": {
+            "minValue": 50,
+            "maxValue": 100
+        } 
+}  
+``` 
+
+### Start with the ID of a Predefined Global Input
+#### Sample API Call
+```curl
+curl \
+  --header "Content-Type: application/json" \
+  --request GET\
+  http://lenneflowserver/api/control/workflows/{workflow-id}/input-data/{input-data-id}/start
+```
+
+# Get the Workflow Run Status
+After starting the workflow, you can access the run status.
+#### Sample API Call
+```curl
+curl \
+  --header "Content-Type: application/json" \
+  --request GET\
+  http://lenneflowserver/api/control/workflows/runs/{workflow-id}/state
+```
