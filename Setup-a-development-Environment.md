@@ -1,4 +1,7 @@
 # Instructions
+**Note:** To deploy the application without importing the entire source code, please refer to the following documentation<br>
+https://github.com/lenneflow/documentation/wiki/Deploy-the-Lenneflow-Application-on-Kubernetes<br><br>
+
 The Lenneflow application consist of multiple projects, with the main project Lenneflow that can be found in the repository linked below.<br> 
 https://github.com/lenneflow/lenneflow.git<br>
 Follow these steps to set up your environment:
