@@ -78,7 +78,7 @@ kubectl config view
 
 Don't forget the replace the local IP (127.0.0.1) by the hostname while entering the "apiServerEndpoint" value to the cluster payload.
 
-#### Generate Access Token
+#### Get API Server Endpoint and Generate Access Token
 To generate the access token please follow these steps.<br><br>
 
 First create a service account.
