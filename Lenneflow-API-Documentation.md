@@ -1,1 +1,1 @@
-Soon
+Please refer to the swagger documentations of the microservices for detailed information.
