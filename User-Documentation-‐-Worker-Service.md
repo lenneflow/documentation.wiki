@@ -46,8 +46,6 @@ curl \
 }      
 ```
 
-
-
 ### Create a Cluster
 Lenneflow enables the creation and management of Kubernetes clusters in the cloud. When creating a cluster, you can specify the minimum and maximum number of nodes for autoscaling, allowing the cluster to adjust resources dynamically based on load, as managed by the cloud provider’s autoscaler. Clusters created through Lenneflow are marked as managed clusters.
 
@@ -79,7 +77,6 @@ curl \
 * supportedFunctionTypes<br>
 These are the supported types of functions. All defined functions are associated with a specific type, which indicates the types of functions supported.
 
-#### Sample Response
 
 ### Register an Existing Cluster
 If you already have fully functional clusters, Lenneflow allows you to register and integrate these clusters for use. This option is ideal for local clusters or other pre-existing clusters you wish to bring into Lenneflow. Registered clusters are marked as unmanaged clusters.
@@ -103,5 +100,7 @@ curl \
      "hostUrl" : "lenneflowworker"  
 }
 ```
-
-#### Sample Response
+*apiServerEndpoint <br>
+Refer to this documentation <br>
+https://github.com/lenneflow/documentation/wiki/Setup-MicroK8s-Cluster <br>
+to see how to get the API Server Endpoint.
