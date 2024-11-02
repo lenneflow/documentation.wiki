@@ -67,7 +67,7 @@ Explanations
 * **functionId**: ID of the function to be executed in this step.
 * **inputData**: The step's input data, which must match the input schema defined for the function.
 
-Note that **input.MinValue** is an expression. During a workflow run, you can access input and output data from each step at any time. For more information, refer to the **Access Workflow Data** section."
+Note that **input.MinValue** is an expression. During a workflow run, you can access input and output data from each step at any time. For more information, refer to the **Access Workflow And Steps Data** section."
 
 ## Create a switch Step
 #### Sample API Call
