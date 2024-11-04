@@ -12,7 +12,7 @@ curl \
   --header "Content-Type: application/json" \
   --request POST\
   --data @payload.json \
-  http://lenneflowserver/api/workers//cloud/credentials
+  http://lenneflowserver/api/worker/cloud/credentials/create
 ```
 #### Sample Payload for AWS
 
@@ -34,7 +34,7 @@ curl \
   --header "Content-Type: application/json" \
   --request POST\
   --data @payload.json \
-  http://lenneflowserver/api/workers/cluster/api-token
+  http://lenneflowserver/api/worker/cluster/api-token/create
 ```
 #### Sample Payload for AWS
 
@@ -55,7 +55,7 @@ curl \
   --header "Content-Type: application/json" \
   --request POST\
   --data @payload.json \
-  http://lenneflowserver/api/workers/cluster/create
+  http://lenneflowserver/api/worker/cluster/create
 ```
 #### Sample Payload
 ```json
@@ -86,7 +86,7 @@ curl \
   --header "Content-Type: application/json" \
   --request POST\
   --data @payload.json \
-  http://lenneflowserver/api/workers/cluster/register
+  http://lenneflowserver/api/worker/cluster/register
 ```
 #### Sample Payload
 ```json
