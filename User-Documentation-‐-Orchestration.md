@@ -8,7 +8,7 @@ curl \
   --header "Content-Type: application/json" \
   --request POST\
   --data @payload.json \
-  http://lenneflowserver/api/control/workflows/input-data
+  http://lenneflowserver/api/control/workflow/input-data/create
 ```
 #### Sample Payload
 ```json
@@ -35,7 +35,7 @@ There are three ways to initiate a workflow run:
 curl \
   --header "Content-Type: application/json" \
   --request GET\
-  http://lenneflowserver/api/control/workflows/{workflow-id}/start
+  http://lenneflowserver/api/control/workflow/{workflow-uid}/start
 ```
 
 ### Start with Global Input as Payload
@@ -45,7 +45,7 @@ curl \
   --header "Content-Type: application/json" \
   --request POST\
   --data @payload.json \
-  http://lenneflowserver/api/control/workflows/{workflow-id}/start
+  http://lenneflowserver/api/control/workflows/{workflow-uid}/start
 ```
 #### Sample Payload
 ```json
@@ -65,7 +65,7 @@ curl \
 curl \
   --header "Content-Type: application/json" \
   --request GET\
-  http://lenneflowserver/api/control/workflows/{workflow-id}/input-data/{input-data-id}/start
+  http://lenneflowserver/api/control/workflow/{workflow-uid}/input-data/{input-data-uid}/start
 ```
 
 # Get the Workflow Run Status
@@ -75,5 +75,5 @@ After starting the workflow, you can access the run status.
 curl \
   --header "Content-Type: application/json" \
   --request GET\
-  http://lenneflowserver/api/control/workflows/runs/{workflow-id}/state
+  http://lenneflowserver/api/control/workflow/run/{run-uid}/state
 ```
