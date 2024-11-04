@@ -9,7 +9,7 @@ curl \
   --header "Content-Type: application/json" \
   --request POST\
   --data @payload.json \
-  http://lenneflowserver/api/workflows
+  http://lenneflowserver/api/workflow/create
 ```
 #### Sample Payload
 
@@ -42,7 +42,7 @@ curl \
   --header "Content-Type: application/json" \
   --request POST\
   --data @payload.json \
-  http://lenneflowserver/api/workflows/steps/simple
+  http://lenneflowserver/api/workflows/steps/simple/create
 ```
 #### Sample Payload
 
@@ -76,7 +76,7 @@ curl \
   --header "Content-Type: application/json" \
   --request POST\
   --data @payload.json \
-  http://lenneflowserver/api/workflows/steps/switch
+  http://lenneflowserver/api/workflows/steps/switch/create
 ```
 #### Sample Payload
 
@@ -121,7 +121,7 @@ curl \
   --header "Content-Type: application/json" \
   --request POST\
   --data @payload.json \
-  http://lenneflowserver/api/workflows/steps/while
+  http://lenneflowserver/api/workflows/steps/while/create
 ```
 #### Sample Payload
 
@@ -150,7 +150,7 @@ curl \
   --header "Content-Type: application/json" \
   --request POST\
   --data @payload.json \
-  http://lenneflowserver/api/workflows/steps/sub-workflow
+  http://lenneflowserver/api/workflows/steps/sub-workflow/create
 ```
 #### Sample Payload
 
