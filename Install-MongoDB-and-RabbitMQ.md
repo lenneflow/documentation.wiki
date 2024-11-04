@@ -69,5 +69,9 @@ Set permissions for the user
 ```
 rabbitmqctl set_permissions -p / username ".*" ".*" ".*"
 ```
+If you want to access RabbitMQ vis UI, you can activate the management plugin.
+```
+rabbitmq-plugins enable rabbitmq_management
+```
 
 
