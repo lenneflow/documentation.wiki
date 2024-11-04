@@ -27,8 +27,8 @@ https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-ubuntu/#std-labe
 https://www.rabbitmq.com/docs/install-debian <br>
 
 
-#### Deploy Lenneflow-k8s-api and Lenneflow-qms-api 
-You can either deploy these applications in a virtual machine or import the source code to run locally using IntelliJ. Ensure to manage application ports to avoid conflicts.
+#### Deploy Lenneflow-k8s-api
+You can either deploy the application in a virtual machine or import the source code to run locally using IntelliJ. Ensure to manage the application port to avoid conflicts. By deploying, it is recommended to run the app as a service with admin rights. 
 
 #### Set Up a Local Kubernetes Cluster 
 For development purposes, you can install a local Kubernetes cluster using MicroK8s. Detailed instructions can be found here.<br>
