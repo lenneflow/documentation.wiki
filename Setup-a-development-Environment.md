@@ -20,11 +20,7 @@ Before starting the project, you must complete the following prerequisites:
 
 #### MongoDB and RabbitMQ Setup 
 Follow the instructions provided at following links to set up your database and RabbitMQ servers.<br>
-
-* MongoDB <br>
-https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-ubuntu/#std-label-install-mdb-community-ubuntu<br>
-* RabbitMQ <br>
-https://www.rabbitmq.com/docs/install-debian <br>
+https://github.com/lenneflow/documentation/wiki/Install-MongoDB-and-RabbitMQ<br>
 
 
 #### Deploy Lenneflow-k8s-api
