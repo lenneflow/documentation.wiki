@@ -19,7 +19,7 @@ curl \
   --header "Content-Type: application/json" \
   --request POST\
   --data @payload.json \
-  http://localhost:47003/api/functions/json-schema
+  http://localhost:47003/api/function/json-schema/create
 ```
 #### Sample Payload
 
@@ -43,7 +43,7 @@ curl \
   --header "Content-Type: application/json" \
   --request POST\
   --data @payload.json \
-  http://localhost:47003/api/functions
+  http://localhost:47003/api/function/create
 ```
 #### Sample Payload
 
