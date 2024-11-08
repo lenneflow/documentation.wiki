@@ -59,19 +59,19 @@ Follow the instructions provided at official link to set up your RabbitMQ server
 https://www.rabbitmq.com/docs/install-debian <br><br>
 Add new admin User
 ```
-rabbitmqctl add_user username password
+sudo rabbitmqctl add_user username password
 ```
 Give admin rights to the user
 ```
-rabbitmqctl set_user_tags username administrator
+sudo rabbitmqctl set_user_tags username administrator
 ```
 Set permissions for the user
 ```
-rabbitmqctl set_permissions -p / username ".*" ".*" ".*"
+sudo rabbitmqctl set_permissions -p / username ".*" ".*" ".*"
 ```
 If you want to access RabbitMQ vis UI, you can activate the management plugin.
 ```
-rabbitmq-plugins enable rabbitmq_management
+sudo rabbitmq-plugins enable rabbitmq_management
 ```
 
 
