@@ -3,7 +3,7 @@ For development purposes, we are using MicroK8s, though alternatives like Miniku
 
 #### Install MicroK8s
 ```bash
-sudo snap install MicroK8s --classic
+sudo snap install microK8s --classic
 ```
 #### Add User to microk8s group
 ```bash
