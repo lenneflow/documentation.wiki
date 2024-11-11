@@ -176,11 +176,15 @@ As previously discussed, you can access both defined input and output data durin
 
 #### Accessing Data:
 For Workflow Step Data: <br>
+Example<br>
 **[myStep.input.minValue]**
 
 * My Step: The name of the workflow step.
-* Input: Specifies the type of data to select, which can be input data for the step or output data from it.
+* Input: Specifies the type of data to select, which can be **input** data for the step or **output** data from it.
 * MinValue: The starting point in the data path, with further segments separated by dots (e.g., data.subdata.subsubdata).<br>
+
+There is also a special key word named **runCount** . <br>
+It can be used to define the stop condition in a do while step for example **"[runCount]>7"**. The step will run 6 times. <br>
 
 To Access Global Input Data:<br>
 **[workflow.input.path.to.the.data]**<br>
@@ -188,4 +192,4 @@ The term workflow.input is static and should not be changed.
 
 #### Creating Expressions:
 For switch cases or loops, it’s necessary to create expressions for evaluation. Lenneflow can evaluate basic expressions such as + , - , >, <= and more. <br>
-These can be combined with accessed data, for example, **"[myStep.input.minValue] > 0"**."
+These can be combined with accessed data, for example, **"[myStep.input.minValue] > 0"**.
