@@ -9,7 +9,7 @@ curl \
   --header "Content-Type: application/json" \
   --request POST\
   --data @payload.json \
-  http://lenneflowserver/api/workflow/create
+  http://lenneflowserver/api/workflows/create
 ```
 #### Sample Payload
 
