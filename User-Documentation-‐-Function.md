@@ -53,6 +53,8 @@ curl \
   "description": "random function",
   "type": "Type7",
   "packageRepository": "DOCKER_HUB",
+  "cpuRequest": "250m",
+  "memoryRequest": "250Mi",
   "resourcePath": "/api/dummy/random",
   "imageName": "lenneflow/dummy-function-random",
   "lazyDeployment": false,
@@ -63,6 +65,8 @@ curl \
 ```
 Some explanations.<br>
 * **type**: Specifies the function type. Each cluster maintains a list of supported function types.
+* **cpuRequest (optional)**: The CPU Request for the function.
+* **memoryRequest (optional)**: The Memory request of the function.
 * **resourcePath**: The resource path for accessing the function.
 * **imageName**: The name of the Docker image on Docker Hub.
 * **lazyDeployment**: If set to true, the function is deployed only when the workflow run starts.
