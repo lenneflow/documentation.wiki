@@ -1,4 +1,5 @@
 Functions are a crucial component of a workflow and are programming language agnostic. The only requirement is that they must support REST API and be deployable as a container image.<br>
+At the moment, **Docker Hub** is the only supported image repository. All functions must be deployed to Docker Hub.<br>
 
 Each function must adhere to the following input payload format and accept asynchronous POST requests:
 ```json
@@ -31,4 +32,5 @@ The callBackUrl specifies the URL to which the result payload should be sent. Th
 * TIMED_OUT
 * SKIPPED
 
-<br>In order to be used by Lenneflow, all functions must be deployed on Docker Hub.
+<br>Please take a look on the following dummy function to see more about functions developement. It s in Java. <br>
+https://github.com/lenneflow/dummy-function-random <br>
