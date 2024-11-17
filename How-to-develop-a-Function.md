@@ -3,9 +3,8 @@ Functions are a crucial component of a workflow and are programming language agn
 Each function must adhere to the following input payload format and accept asynchronous POST requests:
 ```json
 {
-    "callBackUrl" : "http://localhost:8100/api/qms/callback/1/1/1",
+    "callBackUrl" : "",
     "inputData": {
-        "sleepTimeInSeconds": 5
         }
 }
 ```
@@ -17,8 +16,6 @@ The callBackUrl specifies the URL to which the result payload should be sent. Th
     "runStatus" : "COMPLETED",
     "failureReason": "",
     "outputData": {
-        "sleepTimeInMillis": 5000,
-        "sleepTimeInSeconds" : 5
         }
 }
 ```
