@@ -55,7 +55,7 @@ curl \
   --header "Content-Type: application/json" \
   --request POST\
   --data @payload.json \
-  http://lenneflowserver/api/workers/cluster/create
+  http://lenneflowserver/api/workers/cluster/cloud/create
 ```
 #### Sample Payload
 ```json
@@ -86,7 +86,7 @@ curl \
   --header "Content-Type: application/json" \
   --request POST\
   --data @payload.json \
-  http://lenneflowserver/api/workers/cluster/register
+  http://lenneflowserver/api/workers/cluster/local/register
 ```
 #### Sample Payload
 ```json
