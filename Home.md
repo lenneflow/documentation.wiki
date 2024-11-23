@@ -30,7 +30,9 @@ The "orchestration-service" microservice is responsible for the execution and co
 
 
 ## Lenneflow-k8s-api
-Lenneflow-k8s-api is a lenneflow dedicated Kubernetes API designed to master the management and orchestration of Kubernetes clusters on diverse cloud platforms. By utilizing Terraform as its core infrastructure-as-code solution, Lenneflow-k8s-api automates and standardizes the deployment, scaling, and lifecycle management of clusters, reducing operational complexity. This integration with Terraform enables seamless provisioning, configuration, and resource management across multi-cloud environments.
+Lenneflow-k8s-api is a lenneflow dedicated Kubernetes API designed to master the management and orchestration of Kubernetes clusters on diverse cloud platforms. By utilizing Terraform as its core infrastructure-as-code solution, Lenneflow-k8s-api automates and standardizes the deployment, scaling, and lifecycle management of clusters, reducingcomplexity. This integration with Terraform enables provisioning, configuration, and resource management across multi-cloud environments.<br>
+Follow the link below to deploy Lenneflow-k8s-api.<br>
+https://github.com/lenneflow/documentation/wiki/Lenneflow-Kubernetes-API-Deployment
 
 ## Lenneflow-client
 Lenneflow-client is a robust client interface for the Lenneflow application, built with Spring Boot and Bootstrap to deliver a responsive and user-friendly experience. Designed for interaction with the Lenneflow backend vis REST API, it enables users to configure, monitor, and manage workflows efficiently, ensuring good task orchestration. 
