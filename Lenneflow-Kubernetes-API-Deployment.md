@@ -110,4 +110,7 @@ Verify the installation
 terraform -help
 ```
 
+## Install Terraform
+Will follow
+
 
