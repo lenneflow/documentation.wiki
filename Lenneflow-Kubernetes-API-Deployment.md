@@ -10,6 +10,10 @@ The application is spring boot based and need a Java JDK to run.<br>
 ```
 apt install openjdk-17-jdk -y
 ```
+### Install MongoDB
+Please follow the instructions here<br>
+https://github.com/lenneflow/documentation/wiki/Install-MongoDB-and-RabbitMQ<br>
+to install mongodb on the machine. 
 
 ### Download lenneflowk8s
 Now we will download the latest release of the application. In our case we download the version 0.0.2
