@@ -110,7 +110,7 @@ Verify the installation
 terraform -help
 ```
 
-## Install Terraform
+## Install AWS CLI
 Will follow
 
 
