@@ -16,16 +16,16 @@ https://github.com/lenneflow/documentation/wiki/Install-MongoDB-and-RabbitMQ<br>
 to install mongodb on the machine. 
 
 ### Download lenneflowk8s
-Now we will download the latest release of the application. In our case we download the version 0.0.2
+Now we will download the latest release of the application. In our case we download the version 0.0.3
 ```
-wget https://github.com/lenneflow/lenneflow-k8s-api/releases/download/v0.0.2/lenneflow-k8s-api-0.0.2.jar
+wget https://github.com/lenneflow/lenneflow-k8s-api/releases/download/v0.0.3/lenneflow-k8s-api-0.0.3.jar
 ```
 create a directory in /opt for the application and move the jar file into the created directory. 
 ```
 mkdir /opt/lenneflow
 ```
 ```
-mv lenneflow-k8s-api-0.0.2.jar /opt/lenneflow
+mv lenneflow-k8s-api-0.0.3.jar /opt/lenneflow
 ```
 
 ### Create a Systemd File
@@ -43,7 +43,7 @@ User=root
 Type=simple
 
 [Service]
-ExecStart=/usr/bin/java -jar /opt/lenneflow/lenneflow-k8s-api-0.0.2.jar
+ExecStart=/usr/bin/java -jar /opt/lenneflow/lenneflow-k8s-api-0.0.3.jar
 Restart=always
 StandardOutput=syslog
 StandardError=syslog
@@ -111,6 +111,24 @@ terraform -help
 ```
 
 ## Install AWS CLI
-Will follow
+Download the package
+```
+curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"
+```
+
+Unzip the package
+```
+unzip awscliv2.zip
+```
+
+Install AWS CLI
+```
+sudo ./aws/install
+```
+
+Check The installation
+```
+aws
+```
 
 
