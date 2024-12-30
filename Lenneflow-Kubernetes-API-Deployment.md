@@ -38,7 +38,7 @@ and add folowing lines:
 [Unit]
 Description=Lenneflow Kubernetes API
 After=syslog.target
-After=network.target[Service]
+After=network.target
 
 [Service]
 ExecStart=/usr/bin/java -jar /opt/lenneflow/lenneflow-k8s-api-0.0.3.jar
