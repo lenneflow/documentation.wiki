@@ -39,12 +39,12 @@ and add folowing lines:
 Description=Lenneflow Kubernetes API
 After=syslog.target
 After=network.target[Service]
-User=root
-Type=simple
 
 [Service]
 ExecStart=/usr/bin/java -jar /opt/lenneflow/lenneflow-k8s-api-0.0.3.jar
 Restart=always
+User=root
+Type=simple
 StandardOutput=syslog
 StandardError=syslog
 SyslogIdentifier=helloworld
