@@ -47,7 +47,7 @@ User=root
 Type=simple
 StandardOutput=syslog
 StandardError=syslog
-SyslogIdentifier=helloworld
+SyslogIdentifier=lenneflowk8s
 
 [Install]
 WantedBy=multi-user.target
