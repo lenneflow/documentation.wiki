@@ -16,16 +16,16 @@ https://github.com/lenneflow/documentation/wiki/Install-MongoDB-and-RabbitMQ<br>
 to install mongodb on the machine. 
 
 ### Download lenneflowk8s
-Now we will download the latest release of the application. In our case we download the version 0.0.3
+Now we will download the latest release of the application. In our case we download the version 0.0.7
 ```
-wget https://github.com/lenneflow/lenneflow-k8s-api/releases/download/v0.0.3/lenneflow-k8s-api-0.0.3.jar
+wget https://github.com/lenneflow/lenneflow-k8s-api/releases/download/v0.0.7/lenneflow-k8s-api-0.0.7.jar
 ```
 create a directory in /opt for the application and move the jar file into the created directory. 
 ```
 mkdir /opt/lenneflow
 ```
 ```
-mv lenneflow-k8s-api-0.0.3.jar /opt/lenneflow
+mv lenneflow-k8s-api-0.0.7.jar /opt/lenneflow
 ```
 
 ### Create a Systemd File
